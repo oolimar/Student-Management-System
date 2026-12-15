@@ -1,7 +1,11 @@
 Student Management System
-Project Status: Reviewed
+Project Status: Developed & Reviewed [SHA: 542d]
 This project manages student records.
-Developed by: Team2
+Developed by: Team01
+
 Feature 1: Search students by ID.
 Feature status: Completed.
+
 Documentation updated by the development team.
+
+Feature 2: Add student email information.
